@@ -1,10 +1,9 @@
 <!-- dailyblurt:start -->
 ```
-______________________________________
-( Promptness is its own reward, if one )
-( lives by the clock instead of the    )
-( sword.                               )
- --------------------------------------
+________________________________________
+( Bender: "I came here with a simple     )
+( dream, a dream of killing all humans." )
+ ----------------------------------------
    o
     o
         .--.
