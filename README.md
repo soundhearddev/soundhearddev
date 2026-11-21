@@ -1,9 +1,9 @@
 <!-- dailyblurt:start -->
 ```
-________________________________________
-( Bender: "I came here with a simple     )
-( dream, a dream of killing all humans." )
- ----------------------------------------
+_________________________________
+( Each meal weaves stories across )
+( continents.                     )
+ ---------------------------------
    o
     o
         .--.
