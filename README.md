@@ -1,9 +1,11 @@
 <!-- dailyblurt:start -->
 ```
-_________________________________
-( Each meal weaves stories across )
-( continents.                     )
- ---------------------------------
+_______________________________________
+( If you know the answer to a question, )
+( don't ask.                            )
+(                                       )
+( -- Petersen Nesbit                    )
+ ---------------------------------------
    o
     o
         .--.
