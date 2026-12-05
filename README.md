@@ -1,11 +1,8 @@
 <!-- dailyblurt:start -->
 ```
-_______________________________________
-( If you know the answer to a question, )
-( don't ask.                            )
-(                                       )
-( -- Petersen Nesbit                    )
- ---------------------------------------
+____________________
+( I'm into SOFTWARE! )
+ --------------------
    o
     o
         .--.
