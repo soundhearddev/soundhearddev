@@ -1,8 +1,10 @@
 <!-- dailyblurt:start -->
 ```
-____________________
-( I'm into SOFTWARE! )
- --------------------
+_______________________________________
+( If only you knew she loved you, you   )
+( could face the uncertainty of whether )
+( you love her.                         )
+ ---------------------------------------
    o
     o
         .--.
