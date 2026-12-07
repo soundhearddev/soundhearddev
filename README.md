@@ -1,10 +1,12 @@
 <!-- dailyblurt:start -->
 ```
-_______________________________________
-( If only you knew she loved you, you   )
-( could face the uncertainty of whether )
-( you love her.                         )
- ---------------------------------------
+________________________________________
+( The greater part of our happiness      )
+( depends on our dispositions and not on )
+( our circumstances.                     )
+(                                        )
+( -- Martha Washington                   )
+ ----------------------------------------
    o
     o
         .--.
