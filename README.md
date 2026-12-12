@@ -1,12 +1,10 @@
 <!-- dailyblurt:start -->
 ```
-________________________________________
-( The greater part of our happiness      )
-( depends on our dispositions and not on )
-( our circumstances.                     )
-(                                        )
-( -- Martha Washington                   )
- ----------------------------------------
+_____________________________________
+( If you can dream it, you can do it. )
+(                                     )
+( -- Walt Disney                      )
+ -------------------------------------
    o
     o
         .--.
