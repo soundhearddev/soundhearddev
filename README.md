@@ -1,8 +1,11 @@
 <!-- dailyblurt:start -->
 ```
-_____________________________________
-( Your advancement unfolds perfectly. )
- -------------------------------------
+___________________________________
+( Nothing is so often irretrievably )
+( missed as a daily opportunity.    )
+(                                   )
+( -- Ebner-Eschenbach               )
+ -----------------------------------
    o
     o
         .--.
