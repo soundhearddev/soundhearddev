@@ -1,9 +1,13 @@
 <!-- dailyblurt:start -->
 ```
-_____________________________________
-( Why is it taking so long for her to )
-( bring out all the good in you?      )
- -------------------------------------
+________________________________________
+( A fool's brain digests philosophy into )
+( folly, science into superstition, and  )
+( art into pedantry. Hence University    )
+( education.                             )
+(                                        )
+( -- G. B. Shaw                          )
+ ----------------------------------------
    o
     o
         .--.
