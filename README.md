@@ -1,12 +1,11 @@
 <!-- dailyblurt:start -->
 ```
 ________________________________________
-( A fool's brain digests philosophy into )
-( folly, science into superstition, and  )
-( art into pedantry. Hence University    )
-( education.                             )
+( In ordinary life, we hardly realize    )
+( that we receive a great deal more than )
+( we give.                               )
 (                                        )
-( -- G. B. Shaw                          )
+( -- Dietrich Bonhoeffer                 )
  ----------------------------------------
    o
     o
