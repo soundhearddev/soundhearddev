@@ -1,11 +1,9 @@
 <!-- dailyblurt:start -->
 ```
-___________________________________
-( Nothing is so often irretrievably )
-( missed as a daily opportunity.    )
-(                                   )
-( -- Ebner-Eschenbach               )
- -----------------------------------
+_____________________________________
+( Why is it taking so long for her to )
+( bring out all the good in you?      )
+ -------------------------------------
    o
     o
         .--.
